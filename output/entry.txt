@@ -1,0 +1,1 @@
+print([(p,p+2)for p in range(3,100,2)if all(p%d and(p+2)%d for d in range(3,int((p+2)**.5)+1,2))])
